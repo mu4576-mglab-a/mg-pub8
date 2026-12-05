@@ -1,1 +1,2 @@
 Project notes
+Line added by mu4576-att after the base permission was lowered to Read.
